@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EDIT THIS FILE to fill in the About Developer page.
+         Every value below is a PLACEHOLDER and must be replaced by you.
+         Not translatable: the same text is shown in English and Amharic. -->
+    <string name="dev_name" translatable="false">Samuel Diriba</string>
+    <string name="dev_bio" translatable="false">Computer Science student, MERN Fullstack Developer, and Certified Prompt Engineer building web apps, mobile automation pipelines, and stateful LangChain/LangGraph AI agents.</string>
+    <string name="dev_services" translatable="false">Fullstack Web Development (MERN), Mobile App Automation Development, LangChain &amp; LangGraph AI Agents, Database Administration, SEO &amp; Digital Marketing, IT Support</string>
+    <string name="dev_phone" translatable="false">+251 966 747 177</string>
+    <string name="dev_email" translatable="false">samueldirbalink@gmail.com</string>
+    <string name="dev_website" translatable="false">https://www.samueldiriba.com</string>
+</resources>

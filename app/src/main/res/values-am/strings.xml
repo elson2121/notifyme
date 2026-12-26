@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DRAFT Amharic translations: NOT yet reviewed by a native speaker. -->
+    <string name="app_name">Notify Me</string>
+
+    <string name="nav_home">ዋና ገጽ</string>
+    <string name="nav_calendar">የቀን መቁጠሪያ</string>
+    <string name="nav_history">ታሪክ</string>
+    <string name="nav_settings">ቅንብሮች</string>
+
+    <string name="add_reminder">አስታዋሽ ጨምር</string>
+    <string name="add_reminder_title">አዲስ አስታዋሽ</string>
+    <string name="action_back">ተመለስ</string>
+
+    <string name="placeholder_home">አስታዋሾች እዚህ ይታያሉ።</string>
+    <string name="placeholder_calendar">የአስታዋሾች የቀን መቁጠሪያ እይታ እዚህ ይታያል።</string>
+    <string name="placeholder_history">የተጠናቀቁ አስታዋሾች እዚህ ይታያሉ።</string>
+    <string name="placeholder_settings">ቅንብሮች እዚህ ይታያሉ።</string>
+
+    <string name="loading">በመጫን ላይ</string>
+    <string name="message_saved">ተቀምጧል</string>
+    <string name="message_save_failed">ማስቀመጥ አልተቻለም። እባክዎ እንደገና ይሞክሩ።</string>
+
+    <string name="settings_section_profile">መገለጫ</string>
+    <string name="settings_profile_no_name">ስም አልተቀመጠም</string>
+    <string name="settings_edit_profile">መገለጫ አርትዕ</string>
+    <string name="settings_section_language">ቋንቋ</string>
+    <string name="language_system">የስልኩ ነባሪ ቋንቋ</string>
+    <string name="language_english">English</string>
+    <string name="language_amharic">አማርኛ</string>
+    <string name="settings_section_messages">መልእክቶች</string>
+    <string name="settings_personalized_title">ግላዊ መልእክቶች</string>
+    <string name="settings_personalized_desc">በአስታዋሽ መልእክቶች ውስጥ የሚታየውን ስምዎን ይጠቀሙ።</string>
+    <string name="settings_tone_title">የመልእክት ቃና</string>
+    <string name="tone_friendly">ወዳጃዊ</string>
+    <string name="tone_calm">ረጋ ያለ</string>
+    <string name="tone_professional">ሙያዊ</string>
+    <string name="tone_lightly_playful">ቀለል ያለ ተጫዋች</string>
+    <string name="tone_off">ጠፍቷል</string>
+    <string name="settings_section_privacy">ግላዊነት</string>
+    <string name="settings_hide_details_title">የአስታዋሽ ዝርዝሮችን በመቆለፊያ ማያ ገጽ ላይ ደብቅ</string>
+    <string name="settings_hide_details_desc">ሲበራ የመቆለፊያ ማያ ገጹ የመተግበሪያውን ስምና አጠቃላይ መልእክት ብቻ ያሳያል። ሲጠፋ የአስታዋሹ ርዕስ በመቆለፊያው ማያ ገጽ ላይ ይታያል።</string>
+    <string name="settings_section_about">ስለ መተግበሪያው</string>
+    <string name="about_app_body">Notify Me ያለ መለያና ያለ በይነመረብ የሚሰራ አስታዋሽ መተግበሪያ ነው። አስታዋሾችዎና ቅንብሮችዎ በስልክዎ ላይ ብቻ ይቀራሉ።</string>
+    <string name="about_developer_button">ስለ ገንቢው</string>
+
+    <string name="profile_title">መገለጫ</string>
+    <string name="profile_local_note">መገለጫዎ በዚህ ስልክ ላይ ብቻ ይቀመጣል። መለያ መክፈት ወይም መግባት አያስፈልግም።</string>
+    <string name="profile_name_label">የሚታይ ስም</string>
+    <string name="profile_name_supporting">እርስዎን ለመጥራት ያገለግላል። በማንኛውም ጊዜ መቀየር ይችላሉ።</string>
+    <string name="profile_save">አስቀምጥ</string>
+    <string name="profile_preview_label">ቅድመ እይታ</string>
+    <string name="profile_preview_greeting">ሰላም፣ %1$s!</string>
+    <string name="profile_preview_empty">ቅድመ እይታውን ለማየት ስም ያስገቡ።</string>
+    <string name="profile_personalization_off_note">ግላዊ መልእክቶች በቅንብሮች ውስጥ ጠፍተዋል።</string>
+
+    <string name="about_developer_title">ስለ ገንቢው</string>
+    <string name="about_developer_placeholder_note">እነዚህ ዝርዝሮች ቦታ ያዦች ናቸው፤ ገና አልተሞሉም።</string>
+    <string name="dev_label_name">ስም</string>
+    <string name="dev_label_bio">አጭር የሕይወት ታሪክ</string>
+    <string name="dev_label_services">አገልግሎቶች</string>
+    <string name="dev_label_phone">ስልክ</string>
+    <string name="dev_label_email">ኢሜይል</string>
+    <string name="dev_label_website">ድረ ገጽ</string>
+
+    <string name="home_greeting">ሰላም፣ %1$s!</string>
+    <string name="home_greeting_generic">እንኳን ደህና መጡ</string>
+    <string name="home_empty_all_title">እስካሁን አስታዋሽ የለም</string>
+    <string name="home_empty_all_body">የሚጨምሯቸው አስታዋሾች እዚህ ይታያሉ።</string>
+    <string name="home_empty_filter">በአሁኑ ጊዜ በዚህ ዝርዝር ውስጥ ምንም የለም።</string>
+    <string name="home_empty_completed">የተጠናቀቁ አስታዋሾች እዚህ ይታያሉ።</string>
+    <string name="home_error">አስታዋሾችዎን መጫን አልተቻለም።</string>
+    <string name="action_retry">እንደገና ሞክር</string>
+    <string name="action_cancel">ይቅር</string>
+    <string name="action_mark_done">እንደተጠናቀቀ ምልክት አድርግ</string>
+
+    <string name="status_overdue">ጊዜው አልፏል</string>
+    <string name="status_due_today">ዛሬ የሚደርስ</string>
+    <string name="status_upcoming">የሚመጣ</string>
+    <string name="status_snoozed">ተላልፏል</string>
+    <string name="status_completed">ተጠናቅቋል</string>
+
+    <string name="filter_all">ሁሉም</string>
+    <string name="filter_upcoming">የሚመጡ</string>
+    <string name="filter_today">ዛሬ</string>
+    <string name="filter_overdue">ያለፉ</string>
+    <string name="filter_completed">የተጠናቀቁ</string>
+
+    <string name="type_bill">ሂሳብ</string>
+    <string name="type_subscription">የደንበኝነት ምዝገባ</string>
+    <string name="type_personal_event">የግል ዝግጅት</string>
+    <string name="type_community_meeting">የማኅበረሰብ ስብሰባ</string>
+    <string name="type_duty">ተግባር ወይም ሌላ</string>
+    <string name="type_appointment">ቀጠሮ</string>
+    <string name="type_legal">ሕጋዊ</string>
+    <string name="type_with_kind">%1$s · %2$s</string>
+    <string name="bill_electricity">ኤሌክትሪክ</string>
+    <string name="bill_water">ውሃ</string>
+    <string name="bill_internet">ኢንተርኔት</string>
+    <string name="bill_rent">የቤት ኪራይ</string>
+    <string name="bill_other">ሌላ</string>
+    <string name="legal_hearing">የፍርድ ቤት ችሎት</string>
+    <string name="legal_client_appointment">የደንበኛ ቀጠሮ</string>
+    <string name="legal_filing_deadline">ሰነድ የማቅረቢያ ገደብ</string>
+    <string name="legal_preparation_task">የዝግጅት ሥራ</string>
+    <string name="priority_high">ከፍተኛ ቅድሚያ</string>
+
+    <string name="due_label">የሚደርስበት፦ %1$s</string>
+    <string name="due_all_day">%1$s (ቀኑን ሙሉ)</string>
+    <string name="date_time_format">%1$s፣ %2$s</string>
+    <string name="completed_on">የተጠናቀቀው፦ %1$s</string>
+    <string name="checklist_progress">የዝግጅት ዝርዝር %1$d/%2$d</string>
+    <string name="recurrence_until">እስከ %1$s ድረስ ይደገማል</string>
+    <plurals name="recurrence_days">
+        <item quantity="one">በየቀኑ</item>
+        <item quantity="other">በየ%d ቀኑ</item>
+    </plurals>
+    <plurals name="recurrence_weeks">
+        <item quantity="one">በየሳምንቱ</item>
+        <item quantity="other">በየ%d ሳምንቱ</item>
+    </plurals>
+    <plurals name="recurrence_months">
+        <item quantity="one">በየወሩ</item>
+        <item quantity="other">በየ%d ወሩ</item>
+    </plurals>
+    <plurals name="recurrence_years">
+        <item quantity="one">በየዓመቱ</item>
+        <item quantity="other">በየ%d ዓመቱ</item>
+    </plurals>
+    <plurals name="alerts_count">
+        <item quantity="one">%d ቅድመ ማሳሰቢያ</item>
+        <item quantity="other">%d ቅድመ ማሳሰቢያዎች</item>
+    </plurals>
+    <string name="alert_at_due">በሚደርስበት ጊዜ</string>
+    <plurals name="alert_days_before">
+        <item quantity="one">%d ቀን በፊት</item>
+        <item quantity="other">%d ቀን በፊት</item>
+    </plurals>
+    <plurals name="alert_hours_before">
+        <item quantity="one">%d ሰዓት በፊት</item>
+        <item quantity="other">%d ሰዓት በፊት</item>
+    </plurals>
+    <plurals name="alert_minutes_before">
+        <item quantity="one">%d ደቂቃ በፊት</item>
+        <item quantity="other">%d ደቂቃ በፊት</item>
+    </plurals>
+    <string name="alert_off">ጠፍቷል</string>
+
+    <string name="dialog_complete_title">እንደተጠናቀቀ ምልክት ይደረግ?</string>
+    <string name="dialog_complete_body">ይህ በተጠናቀቁት ታሪክ ውስጥ ይመዘገባል። ተደጋጋሚ አስታዋሽ ከዚያ ወደሚቀጥለው ቀኑ ይሄዳል።</string>
+    <string name="message_completed">እንደተጠናቀቀ ምልክት ተደርጓል</string>
+    <string name="message_already_completed">ቀድሞውኑ ተጠናቅቋል</string>
+    <string name="message_not_available">ይህ አስታዋሽ ከእንግዲህ አይገኝም።</string>
+    <string name="message_action_failed">አስታዋሹን ማዘመን አልተቻለም። እባክዎ እንደገና ይሞክሩ።</string>
+
+    <string name="details_title">የአስታዋሽ ዝርዝር</string>
+    <string name="details_not_found">ይህ አስታዋሽ ከእንግዲህ አይገኝም።</string>
+    <string name="details_section_when">መቼ</string>
+    <string name="details_time_zone">የሰዓት ሰቅ</string>
+    <string name="details_amount">መጠን</string>
+    <string name="details_location">ቦታ</string>
+    <string name="details_alerts">ቅድመ ማሳሰቢያዎች</string>
+    <string name="details_checklist">የዝግጅት ዝርዝር</string>
+    <string name="checklist_item_done">ተጠናቅቋል</string>
+    <string name="checklist_item_open">አልተጠናቀቀም</string>
+    <string name="checklist_item_line">%1$s (%2$s)</string>
+    <string name="details_legal">የሕግ ዝርዝሮች</string>
+    <string name="details_court">ፍርድ ቤት</string>
+    <string name="details_case_reference">የመዝገብ ቁጥር</string>
+    <string name="details_client">ደንበኛ</string>
+    <string name="details_legal_notes">የሕግ ማስታወሻ</string>
+    <string name="details_history">የማጠናቀቅ ታሪክ</string>
+    <string name="details_no_history">ገና አልተጠናቀቀም።</string>
+
+    <string name="edit_reminder_title">አስታዋሽ አርትዕ</string>
+    <string name="action_ok">እሺ</string>
+    <string name="action_edit">አርትዕ</string>
+    <string name="action_reopen">እንደገና ክፈት</string>
+    <string name="dialog_reopen_title">ይህ አስታዋሽ እንደገና ይከፈት?</string>
+    <string name="dialog_reopen_body">ወደ ንቁ ዝርዝርዎ ይመለሳል። የማጠናቀቅ ታሪክዎ ይቀራል።</string>
+    <string name="message_reopened">አስታዋሹ እንደገና ተከፍቷል</string>
+    <string name="message_reminder_saved">አስታዋሹ ተቀምጧል</string>
+    <string name="message_reminder_updated">አስታዋሹ ተዘምኗል</string>
+
+    <string name="form_section_category">ምድብ</string>
+    <string name="form_bill_kind">የሂሳብ ዓይነት</string>
+    <string name="form_legal_kind">የሕግ ዓይነት</string>
+    <string name="form_title_label">ርዕስ</string>
+    <string name="form_description_label">መግለጫ (አማራጭ)</string>
+    <string name="form_section_when">የሚደርስበት ቀንና ሰዓት</string>
+    <string name="form_select_date">ቀን ምረጥ</string>
+    <string name="form_use_time">የተወሰነ ሰዓት አዘጋጅ</string>
+    <string name="form_past_notice">ይህ ቀን አልፏል፤ ስለዚህ አስታዋሹ ጊዜው እንዳለፈ ሆኖ ይታያል።</string>
+    <string name="form_priority">ቅድሚያ</string>
+    <string name="priority_low">ዝቅተኛ</string>
+    <string name="priority_normal">መደበኛ</string>
+    <string name="priority_chip_high">ከፍተኛ</string>
+    <string name="form_location">ቦታ (አማራጭ)</string>
+    <string name="form_amount">መጠን (አማራጭ)</string>
+    <string name="form_currency">ምንዛሬ</string>
+    <string name="form_legal_privacy_note">እነዚህ ዝርዝሮች በዚህ ስልክ ላይ ብቻ ይቀመጣሉ፤ በአስታዋሾች ዝርዝር ውስጥ አይታዩም።</string>
+    <string name="form_court">ፍርድ ቤት ወይም መሥሪያ ቤት (አማራጭ)</string>
+    <string name="form_case_reference">የመዝገብ ወይም የደንበኛ ቁጥር (አማራጭ)</string>
+    <string name="form_client">የደንበኛ ስም (አማራጭ)</string>
+    <string name="form_legal_notes">የግል ማስታወሻ (አማራጭ)</string>
+    <string name="form_alerts">ቅድመ ማሳሰቢያዎች</string>
+    <string name="form_alerts_help">መቼ እንዲያስታውስዎ እንደሚፈልጉ ይምረጡ። ምንም ካልመረጡ ይህ አስታዋሽ ማሳወቂያ አይልክም።</string>
+    <string name="form_recurrence">መደጋገም</string>
+    <string name="recurrence_none">አይደገምም</string>
+    <string name="recurrence_weekly">በየሳምንቱ</string>
+    <string name="recurrence_monthly">በየወሩ</string>
+    <string name="recurrence_quarterly">በየሦስት ወሩ</string>
+    <string name="recurrence_yearly">በየዓመቱ</string>
+    <string name="recurrence_custom">ብጁ</string>
+    <string name="form_custom_every">በየስንት (ቁጥር)</string>
+    <string name="unit_days">ቀናት</string>
+    <string name="unit_weeks">ሳምንታት</string>
+    <string name="unit_months">ወራት</string>
+    <string name="unit_years">ዓመታት</string>
+    <string name="form_ends_on">የሚያበቃበት ቀን (አማራጭ)</string>
+    <string name="form_clear">አጽዳ</string>
+    <string name="form_recurrence_note">ተደጋጋሚ አስታዋሽ እንደተጠናቀቀ ምልክት ሲያደርጉ ወደሚቀጥለው ቀኑ ይሄዳል።</string>
+    <string name="form_checklist">የዝግጅት ዝርዝር (አማራጭ)</string>
+    <string name="form_checklist_item">ንጥል</string>
+    <string name="form_remove_item">ንጥሉን አስወግድ</string>
+    <string name="form_add_item">ንጥል ጨምር</string>
+    <string name="form_save">አስቀምጥ</string>
+    <string name="error_title_required">ርዕስ ያስገቡ።</string>
+    <string name="error_title_too_long">ርዕሱ በጣም ረጅም ነው (ቢበዛ %1$d ፊደላት)።</string>
+    <string name="error_date_required">የሚደርስበትን ቀን ይምረጡ።</string>
+    <string name="error_amount_invalid">ትክክለኛ መጠን ያስገቡ፣ ለምሳሌ 1,250.50 ወይም 1250.50።</string>
+    <string name="error_currency_invalid">ባለ 3 ፊደል የምንዛሬ ኮድ ይጠቀሙ፣ ለምሳሌ ETB።</string>
+    <string name="error_interval_invalid">ከ1 እስከ 999 ያለ ቁጥር ያስገቡ።</string>
+    <string name="error_recurrence_end">የማብቂያ ቀኑ ከሚደርስበት ቀን በፊት መሆን አይችልም።</string>
+
+    <string name="channel_advance_name">ቅድመ ማሳሰቢያዎች</string>
+    <string name="channel_advance_desc">አስታዋሽ ከመድረሱ በፊት የሚመጡ ማሳወቂያዎች።</string>
+    <string name="channel_due_name">የሚደርስበት ጊዜ ማሳሰቢያዎች</string>
+    <string name="channel_due_desc">አስታዋሽ ሲደርስ የሚመጡ ማሳወቂያዎች።</string>
+    <string name="notif_public_text">አስታዋሽ አለዎት</string>
+    <string name="notif_body">%1$s — %2$s</string>
+    <string name="notif_greeting_friendly">ሰላም %1$s!</string>
+    <string name="notif_greeting_calm">%1$s፣</string>
+    <string name="notif_greeting_professional">ውድ %1$s፣</string>
+    <string name="notif_greeting_playful">ሃይ %1$s!</string>
+    <string name="notif_due_now">አሁን ይደርሳል</string>
+    <plurals name="notif_due_days">
+        <item quantity="one">በ%d ቀን ውስጥ ይደርሳል</item>
+        <item quantity="other">በ%d ቀን ውስጥ ይደርሳል</item>
+    </plurals>
+    <plurals name="notif_due_hours">
+        <item quantity="one">በ%d ሰዓት ውስጥ ይደርሳል</item>
+        <item quantity="other">በ%d ሰዓት ውስጥ ይደርሳል</item>
+    </plurals>
+    <plurals name="notif_due_minutes">
+        <item quantity="one">በ%d ደቂቃ ውስጥ ይደርሳል</item>
+        <item quantity="other">በ%d ደቂቃ ውስጥ ይደርሳል</item>
+    </plurals>
+    <string name="notif_title_bill_soon">የሂሳብ ክፍያ ቀን እየተቃረበ ነው</string>
+    <string name="notif_title_bill_now">የሂሳብ ክፍያ ጊዜ ደርሷል</string>
+    <string name="notif_title_subscription_soon">የምዝገባ እድሳት እየተቃረበ ነው</string>
+    <string name="notif_title_subscription_now">የምዝገባ እድሳት ጊዜ ደርሷል</string>
+    <string name="notif_title_hearing_soon">የፍርድ ቤት ቀጠሮ ማስታወሻ</string>
+    <string name="notif_title_hearing_now">የፍርድ ቤት ችሎት አሁን ነው</string>
+    <string name="notif_title_client_soon">የደንበኛ ቀጠሮ ማስታወሻ</string>
+    <string name="notif_title_client_now">የደንበኛ ቀጠሮ አሁን ነው</string>
+    <string name="notif_title_filing_soon">ሰነድ የማቅረቢያ ገደብ እየተቃረበ ነው</string>
+    <string name="notif_title_filing_now">ሰነድ የማቅረቢያ ገደብ ደርሷል</string>
+    <string name="notif_title_preparation_soon">የዝግጅት ማስታወሻ</string>
+    <string name="notif_title_preparation_now">የዝግጅት ጊዜ ደርሷል</string>
+    <string name="notif_title_appointment_soon">የቀጠሮ ማስታወሻ</string>
+    <string name="notif_title_appointment_now">ቀጠሮው አሁን ነው</string>
+    <string name="notif_title_meeting_soon">የስብሰባ ማስታወሻ</string>
+    <string name="notif_title_meeting_now">ስብሰባው አሁን ይጀምራል</string>
+    <string name="notif_title_event_soon">የግል ዝግጅት ማስታወሻ</string>
+    <string name="notif_title_event_now">ዝግጅቱ አሁን ይጀምራል</string>
+    <string name="notif_title_duty_soon">የተግባር ማስታወሻ</string>
+    <string name="notif_title_duty_now">የተግባር ጊዜ ደርሷል</string>
+
+    <string name="rationale_title">ማሳወቂያዎች ይብሩ?</string>
+    <string name="rationale_body">Notify Me ከሂሳብ፣ ከቀጠሮና ከፍርድ ቤት ቀን በፊት ለማሳሰብ ማሳወቂያዎችን ይጠቀማል። ያለእነሱ አስታዋሾችዎ በመተግበሪያው ውስጥ ይቆያሉ እንጂ አያሳውቁዎትም።</string>
+    <string name="rationale_allow">ፍቀድ</string>
+    <string name="rationale_not_now">አሁን አይደለም</string>
+
+    <string name="health_title">የአስታዋሽ ማሳወቂያዎች</string>
+    <string name="health_notifications_on">ማሳወቂያዎች በርተዋል።</string>
+    <string name="health_notifications_off">ማሳወቂያዎች ጠፍተዋል፤ ስለዚህ አስታዋሾች አያሳውቅዎትም።</string>
+    <string name="health_exact_on">ትክክለኛ ሰዓት መጠቀም ተፈቅዷል።</string>
+    <string name="health_exact_off">ትክክለኛ ሰዓት መጠቀም አልተፈቀደም። ማሳሰቢያዎች ጥቂት ደቂቃ ሊዘገዩ ይችላሉ።</string>
+    <string name="health_channel_blocked">ከአስታዋሽ የማሳወቂያ ምድቦች አንዱ በአንድሮይድ ቅንብር ውስጥ ጠፍቷል፤ ስለዚህ አንዳንድ ማንቂያዎች አይታዩም።</string>
+    <string name="health_open_notification_settings">የማሳወቂያ ቅንብሮች</string>
+    <string name="health_open_alarm_settings">ትክክለኛ ማንቂያዎችን ፍቀድ</string>
+    <string name="health_open_battery_settings">የባትሪ ቅንብሮች</string>
+    <string name="health_battery_note">አንዳንድ ስልኮች ባትሪ ለመቆጠብ ማሳሰቢያዎችን ያዘገያሉ ወይም ያግዳሉ። ማሳሰቢያዎች ቢዘገዩ ወይም ቢጠፉ፣ በባትሪ ቅንብሮች ውስጥ Notify Me በጀርባ እንዲሠራ ይፍቀዱ። ስልኩ ሲጠፋ ማሳሰቢያዎች ሊደርሱ አይችሉም፤ ስልኩ እንደገና ሲነሳና ሲከፈት ይቀጥላሉ። መተግበሪያው በኃይል ከተዘጋ፣ እንደገና እስኪከፍቱት ድረስ ማሳሰቢያዎች አይሠሩም።</string>
+    <string name="filter_archived">በማህደር የተቀመጡ</string>
+    <string name="home_empty_archived">በማህደር የተቀመጡ አስታዋሾች እዚህ ይታያሉ።</string>
+    <string name="status_archived">በማህደር የተቀመጠ</string>
+    <string name="action_archive">ወደ ማህደር አስቀምጥ</string>
+    <string name="action_restore">መልስ</string>
+    <string name="action_delete">ሰርዝ</string>
+    <string name="dialog_delete_title">ይህ አስታዋሽ ይሰረዝ?</string>
+    <string name="dialog_delete_body">ይህ አስታዋሹንና ማንቂያዎቹን እስከመጨረሻው ያስወግዳል። ቀድሞ የተመዘገበ የማጠናቀቅ ታሪክ ይቀራል። ይህን መመለስ አይቻልም።</string>
+    <string name="message_archived">አስታዋሹ በማህደር ተቀምጧል። ማንቂያዎቹ ጠፍተዋል።</string>
+    <string name="message_restored">አስታዋሹ ተመልሷል</string>
+    <string name="message_deleted">አስታዋሹ ተሰርዟል</string>
+</resources>

@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notify Me</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="add_reminder">Add reminder</string>
+    <string name="add_reminder_title">New reminder</string>
+    <string name="action_back">Back</string>
+
+    <string name="placeholder_home">Your reminders will appear here.</string>
+    <string name="placeholder_calendar">A calendar view of your reminders will appear here.</string>
+    <string name="placeholder_history">Completed reminders will appear here.</string>
+    <string name="placeholder_settings">Settings will appear here.</string>
+
+    <string name="loading">Loading</string>
+    <string name="message_saved">Saved</string>
+    <string name="message_save_failed">Could not save. Please try again.</string>
+
+    <string name="settings_section_profile">Profile</string>
+    <string name="settings_profile_no_name">No name set</string>
+    <string name="settings_edit_profile">Edit profile</string>
+    <string name="settings_section_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_amharic">አማርኛ</string>
+    <string name="settings_section_messages">Messages</string>
+    <string name="settings_personalized_title">Personalized messages</string>
+    <string name="settings_personalized_desc">Use your display name in reminder messages.</string>
+    <string name="settings_tone_title">Message tone</string>
+    <string name="tone_friendly">Friendly</string>
+    <string name="tone_calm">Calm</string>
+    <string name="tone_professional">Professional</string>
+    <string name="tone_lightly_playful">Lightly playful</string>
+    <string name="tone_off">Off</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_hide_details_title">Hide reminder details on the lock screen</string>
+    <string name="settings_hide_details_desc">When on, the lock screen shows only the app name and a generic message. When off, the reminder title is shown on the lock screen.</string>
+    <string name="settings_section_about">About</string>
+    <string name="about_app_body">Notify Me is an offline-first reminder app. It works without an account or internet connection, and your reminders and settings stay on your device.</string>
+    <string name="about_developer_button">About the developer</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_local_note">Your profile is stored only on this device. No account or sign-in is needed.</string>
+    <string name="profile_name_label">Display name</string>
+    <string name="profile_name_supporting">Used to greet you. You can change it any time.</string>
+    <string name="profile_save">Save</string>
+    <string name="profile_preview_label">Preview</string>
+    <string name="profile_preview_greeting">Hello, %1$s!</string>
+    <string name="profile_preview_empty">Enter a name to see a preview.</string>
+    <string name="profile_personalization_off_note">Personalized messages are turned off in Settings.</string>
+
+    <string name="about_developer_title">About the developer</string>
+    <string name="about_developer_placeholder_note">These details are placeholders and have not been filled in yet.</string>
+    <string name="dev_label_name">Name</string>
+    <string name="dev_label_bio">Biography</string>
+    <string name="dev_label_services">Services</string>
+    <string name="dev_label_phone">Phone</string>
+    <string name="dev_label_email">Email</string>
+    <string name="dev_label_website">Website</string>
+
+    <string name="home_greeting">Hello, %1$s!</string>
+    <string name="home_greeting_generic">Welcome</string>
+    <string name="home_empty_all_title">No reminders yet</string>
+    <string name="home_empty_all_body">Reminders you add will appear here.</string>
+    <string name="home_empty_filter">Nothing in this list right now.</string>
+    <string name="home_empty_completed">Completed reminders will appear here.</string>
+    <string name="home_error">Could not load your reminders.</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_mark_done">Mark as completed</string>
+
+    <string name="status_overdue">Overdue</string>
+    <string name="status_due_today">Due today</string>
+    <string name="status_upcoming">Upcoming</string>
+    <string name="status_snoozed">Snoozed</string>
+    <string name="status_completed">Completed</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_completed">Completed</string>
+
+    <string name="type_bill">Bill</string>
+    <string name="type_subscription">Subscription</string>
+    <string name="type_personal_event">Personal event</string>
+    <string name="type_community_meeting">Community meeting</string>
+    <string name="type_duty">Duty or other task</string>
+    <string name="type_appointment">Appointment</string>
+    <string name="type_legal">Legal</string>
+    <string name="type_with_kind">%1$s · %2$s</string>
+    <string name="bill_electricity">Electricity</string>
+    <string name="bill_water">Water</string>
+    <string name="bill_internet">Internet</string>
+    <string name="bill_rent">Rent</string>
+    <string name="bill_other">Other</string>
+    <string name="legal_hearing">Court hearing</string>
+    <string name="legal_client_appointment">Client appointment</string>
+    <string name="legal_filing_deadline">Filing deadline</string>
+    <string name="legal_preparation_task">Preparation task</string>
+    <string name="priority_high">High priority</string>
+
+    <string name="due_label">Due: %1$s</string>
+    <string name="due_all_day">%1$s (all day)</string>
+    <string name="date_time_format">%1$s, %2$s</string>
+    <string name="completed_on">Completed: %1$s</string>
+    <string name="checklist_progress">Checklist %1$d/%2$d</string>
+    <string name="recurrence_until">Repeats until %1$s</string>
+    <plurals name="recurrence_days">
+        <item quantity="one">Every day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <plurals name="recurrence_weeks">
+        <item quantity="one">Every week</item>
+        <item quantity="other">Every %d weeks</item>
+    </plurals>
+    <plurals name="recurrence_months">
+        <item quantity="one">Every month</item>
+        <item quantity="other">Every %d months</item>
+    </plurals>
+    <plurals name="recurrence_years">
+        <item quantity="one">Every year</item>
+        <item quantity="other">Every %d years</item>
+    </plurals>
+    <plurals name="alerts_count">
+        <item quantity="one">%d advance alert</item>
+        <item quantity="other">%d advance alerts</item>
+    </plurals>
+    <string name="alert_at_due">At due time</string>
+    <plurals name="alert_days_before">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+    <plurals name="alert_hours_before">
+        <item quantity="one">%d hour before</item>
+        <item quantity="other">%d hours before</item>
+    </plurals>
+    <plurals name="alert_minutes_before">
+        <item quantity="one">%d minute before</item>
+        <item quantity="other">%d minutes before</item>
+    </plurals>
+    <string name="alert_off">off</string>
+
+    <string name="dialog_complete_title">Mark as completed?</string>
+    <string name="dialog_complete_body">This records it in your completed history. A repeating reminder then moves to its next date.</string>
+    <string name="message_completed">Marked as completed</string>
+    <string name="message_already_completed">Already completed</string>
+    <string name="message_not_available">That reminder is no longer available.</string>
+    <string name="message_action_failed">Could not update the reminder. Please try again.</string>
+
+    <string name="details_title">Reminder details</string>
+    <string name="details_not_found">This reminder is no longer available.</string>
+    <string name="details_section_when">When</string>
+    <string name="details_time_zone">Time zone</string>
+    <string name="details_amount">Amount</string>
+    <string name="details_location">Location</string>
+    <string name="details_alerts">Advance alerts</string>
+    <string name="details_checklist">Checklist</string>
+    <string name="checklist_item_done">done</string>
+    <string name="checklist_item_open">not done</string>
+    <string name="checklist_item_line">%1$s (%2$s)</string>
+    <string name="details_legal">Legal details</string>
+    <string name="details_court">Court</string>
+    <string name="details_case_reference">Case reference</string>
+    <string name="details_client">Client</string>
+    <string name="details_legal_notes">Legal notes</string>
+    <string name="details_history">Completion history</string>
+    <string name="details_no_history">Not completed yet.</string>
+
+    <string name="edit_reminder_title">Edit reminder</string>
+    <string name="action_ok">OK</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_reopen">Reopen</string>
+    <string name="dialog_reopen_title">Reopen this reminder?</string>
+    <string name="dialog_reopen_body">It returns to your active list. Your completion history is kept.</string>
+    <string name="message_reopened">Reminder reopened</string>
+    <string name="message_reminder_saved">Reminder saved</string>
+    <string name="message_reminder_updated">Reminder updated</string>
+
+    <string name="form_section_category">Category</string>
+    <string name="form_bill_kind">Bill type</string>
+    <string name="form_legal_kind">Legal type</string>
+    <string name="form_title_label">Title</string>
+    <string name="form_description_label">Description (optional)</string>
+    <string name="form_section_when">Due date and time</string>
+    <string name="form_select_date">Select date</string>
+    <string name="form_use_time">Set a specific time</string>
+    <string name="form_past_notice">This date has already passed, so the reminder will show as overdue.</string>
+    <string name="form_priority">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_normal">Normal</string>
+    <string name="priority_chip_high">High</string>
+    <string name="form_location">Location (optional)</string>
+    <string name="form_amount">Amount (optional)</string>
+    <string name="form_currency">Currency</string>
+    <string name="form_legal_privacy_note">These details stay on this device and are not shown in the reminder list.</string>
+    <string name="form_court">Court or office (optional)</string>
+    <string name="form_case_reference">Case or client reference (optional)</string>
+    <string name="form_client">Client name (optional)</string>
+    <string name="form_legal_notes">Private notes (optional)</string>
+    <string name="form_alerts">Advance alerts</string>
+    <string name="form_alerts_help">Choose when you want to be reminded. If you choose none, this reminder will not send notifications.</string>
+    <string name="form_recurrence">Repeat</string>
+    <string name="recurrence_none">Does not repeat</string>
+    <string name="recurrence_weekly">Weekly</string>
+    <string name="recurrence_monthly">Monthly</string>
+    <string name="recurrence_quarterly">Quarterly</string>
+    <string name="recurrence_yearly">Yearly</string>
+    <string name="recurrence_custom">Custom</string>
+    <string name="form_custom_every">Repeat every (number)</string>
+    <string name="unit_days">Days</string>
+    <string name="unit_weeks">Weeks</string>
+    <string name="unit_months">Months</string>
+    <string name="unit_years">Years</string>
+    <string name="form_ends_on">Ends on (optional)</string>
+    <string name="form_clear">Clear</string>
+    <string name="form_recurrence_note">When you mark a repeating reminder as completed, it moves to its next date.</string>
+    <string name="form_checklist">Checklist (optional)</string>
+    <string name="form_checklist_item">Item</string>
+    <string name="form_remove_item">Remove item</string>
+    <string name="form_add_item">Add item</string>
+    <string name="form_save">Save</string>
+    <string name="error_title_required">Enter a title.</string>
+    <string name="error_title_too_long">The title is too long (maximum %1$d characters).</string>
+    <string name="error_date_required">Choose a due date.</string>
+    <string name="error_amount_invalid">Enter a valid amount, for example 1,250.50 or 1250.50.</string>
+    <string name="error_currency_invalid">Use a 3-letter currency code, for example ETB.</string>
+    <string name="error_interval_invalid">Enter a number from 1 to 999.</string>
+    <string name="error_recurrence_end">The end date cannot be before the due date.</string>
+
+    <string name="channel_advance_name">Advance alerts</string>
+    <string name="channel_advance_desc">Notifications that arrive before a reminder is due.</string>
+    <string name="channel_due_name">Due-time alerts</string>
+    <string name="channel_due_desc">Notifications that arrive when a reminder is due.</string>
+    <string name="notif_public_text">You have a reminder</string>
+    <string name="notif_body">%1$s — %2$s</string>
+    <string name="notif_greeting_friendly">Hi %1$s!</string>
+    <string name="notif_greeting_calm">%1$s,</string>
+    <string name="notif_greeting_professional">Dear %1$s,</string>
+    <string name="notif_greeting_playful">Hey %1$s!</string>
+    <string name="notif_due_now">due now</string>
+    <plurals name="notif_due_days">
+        <item quantity="one">due in %d day</item>
+        <item quantity="other">due in %d days</item>
+    </plurals>
+    <plurals name="notif_due_hours">
+        <item quantity="one">due in %d hour</item>
+        <item quantity="other">due in %d hours</item>
+    </plurals>
+    <plurals name="notif_due_minutes">
+        <item quantity="one">due in %d minute</item>
+        <item quantity="other">due in %d minutes</item>
+    </plurals>
+    <string name="notif_title_bill_soon">Bill due soon</string>
+    <string name="notif_title_bill_now">Bill due now</string>
+    <string name="notif_title_subscription_soon">Subscription renewal approaching</string>
+    <string name="notif_title_subscription_now">Subscription renewal due</string>
+    <string name="notif_title_hearing_soon">Court date reminder</string>
+    <string name="notif_title_hearing_now">Court hearing now</string>
+    <string name="notif_title_client_soon">Client appointment reminder</string>
+    <string name="notif_title_client_now">Client appointment now</string>
+    <string name="notif_title_filing_soon">Filing deadline approaching</string>
+    <string name="notif_title_filing_now">Filing deadline due</string>
+    <string name="notif_title_preparation_soon">Preparation reminder</string>
+    <string name="notif_title_preparation_now">Preparation due now</string>
+    <string name="notif_title_appointment_soon">Appointment reminder</string>
+    <string name="notif_title_appointment_now">Appointment now</string>
+    <string name="notif_title_meeting_soon">Meeting reminder</string>
+    <string name="notif_title_meeting_now">Meeting starting now</string>
+    <string name="notif_title_event_soon">Event reminder</string>
+    <string name="notif_title_event_now">Event starting now</string>
+    <string name="notif_title_duty_soon">Task reminder</string>
+    <string name="notif_title_duty_now">Task due now</string>
+
+    <string name="rationale_title">Turn on notifications?</string>
+    <string name="rationale_body">Notify Me uses notifications to warn you before bills, appointments and court dates. Without them, your reminders stay in the app but will not alert you.</string>
+    <string name="rationale_allow">Allow</string>
+    <string name="rationale_not_now">Not now</string>
+
+    <string name="health_title">Reminder notifications</string>
+    <string name="health_notifications_on">Notifications are on.</string>
+    <string name="health_notifications_off">Notifications are off, so reminders will not alert you.</string>
+    <string name="health_exact_on">Exact timing is allowed.</string>
+    <string name="health_exact_off">Exact timing is not allowed. Alerts may arrive a few minutes late.</string>
+    <string name="health_channel_blocked">One of the reminder notification categories is turned off in Android settings, so some alerts will not appear.</string>
+    <string name="health_open_notification_settings">Notification settings</string>
+    <string name="health_open_alarm_settings">Allow exact alarms</string>
+    <string name="health_open_battery_settings">Battery settings</string>
+    <string name="health_battery_note">Some phones delay or block alerts to save battery. If alerts are late or missing, allow Notify Me to run in the background in your battery settings. Alerts cannot arrive while the phone is off; they resume after it restarts and is unlocked. If the app is force-stopped, alerts stay off until you open it again.</string>
+    <string name="filter_archived">Archived</string>
+    <string name="home_empty_archived">Archived reminders will appear here.</string>
+    <string name="status_archived">Archived</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_delete">Delete</string>
+    <string name="dialog_delete_title">Delete this reminder?</string>
+    <string name="dialog_delete_body">This permanently removes the reminder and its alerts. Completion history already recorded is kept. This cannot be undone.</string>
+    <string name="message_archived">Reminder archived. Its alerts are turned off.</string>
+    <string name="message_restored">Reminder restored</string>
+    <string name="message_deleted">Reminder deleted</string>
+</resources>
